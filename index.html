@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sudhanshu Pandey · Full-stack engineer building AI developer tools</title>
+    <meta
+      name="description"
+      content="Sudhanshu Pandey is a full-stack engineer (TypeScript, Next.js, Node.js, PostgreSQL) building AI developer tools: Suddh0, an AI app builder, and an AI pull-request reviewer GitHub App."
+    />
+    <meta name="theme-color" content="#f3ead8" />
+    <meta property="og:title" content="Sudhanshu Pandey · Full-stack engineer" />
+    <meta property="og:description" content="I build AI agents that write working apps, and reviewers that read your pull requests." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches ? "reduce" : "motion");
+        if (matchMedia("(pointer: fine)").matches) d.classList.add("fine");
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="loader" aria-hidden="true">
+      <span class="loader__line"></span>
+      <span class="loader__text mono">booting agent</span>
+      <svg class="loader__curve" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 0 H100 V0 Q50 10 0 0 Z" /></svg>
+    </div>
+
+    <header class="nav">
+      <a class="nav__brand" href="#top" data-scroll>Sudhanshu Pandey</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work" data-scroll>Work</a>
+        <a href="#about" data-scroll>About</a>
+        <a href="#stack" data-scroll>Stack</a>
+        <a href="#path" data-scroll>Path</a>
+      </nav>
+      <a class="pill pill--small" href="#contact" data-scroll data-magnetic>Let's talk <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top" aria-labelledby="hero-name">
+        <canvas class="hero__bot" id="bot" aria-hidden="true"></canvas>
+        <span class="sticker sticker--star" aria-hidden="true"></span>
+        <span class="sticker sticker--code" aria-hidden="true">&lt;/&gt;</span>
+        <span class="sticker sticker--ai" aria-hidden="true">AI</span>
+
+        <p class="hero__tag mono" data-intro><span class="dot"></span>Engineer. Builder. AI tools.</p>
+        <div class="hero__left" data-intro>
+          <p class="mono accent">01 / Presence</p>
+          <p class="hero__plus" aria-hidden="true">+</p>
+          <p class="mono muted">Full-stack<br />AI agents<br />Developer tools</p>
+        </div>
+        <div class="hero__right" data-intro>
+          <p class="mono muted">Based in India · Gorakhpur</p>
+          <p class="hero__role">
+            <span class="hero__role-small">A full-stack</span>
+            <span class="hero__role-word" id="role-word" aria-live="polite">Engineer</span>
+          </p>
+        </div>
+
+        <div class="hero__center">
+          <h1 class="hero__name" id="hero-name"><span data-split>Sudhanshu</span> <span data-split>Pandey</span></h1>
+          <p class="hero__lede" data-intro>
+            I build AI agents that write working apps,<br class="br-wide" />
+            and reviewers that read your pull requests.
+          </p>
+          <div class="hero__cta" data-intro>
+            <a class="pill" href="#work" data-scroll data-magnetic>Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="link" href="#contact" data-scroll>Start a conversation</a>
+          </div>
+        </div>
+
+        <div class="hero__foot mono muted" data-intro>
+          <span>Scroll to discover ↓</span>
+          <span class="hide-sm">B.Tech CSE · 2022 – 2026</span>
+          <span class="hide-sm">An ongoing build</span>
+        </div>
+      </section>
+
+      <!-- NAME MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Sudhanshu Pandey <i>✦</i> AI agents <i>✦</i>&nbsp;</span>
+          <span>Sudhanshu Pandey <i>✦</i> AI agents <i>✦</i>&nbsp;</span>
+        </div>
+      </div>
+
+      <!-- ABOUT -->
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <p class="label mono"><span class="accent">02</span> / About</p>
+        <h2 class="visually-hidden" id="about-title">About</h2>
+        <p class="about__text" data-words>
+          Full-stack engineer working in TypeScript, Next.js, Node.js and PostgreSQL. I build AI-powered developer tools,
+          and I make them measure themselves: every run is logged, every success rate is real.
+        </p>
+        <dl class="stats">
+          <div class="stat">
+            <dt class="mono muted">Suddh0 · working apps</dt>
+            <dd><span data-count="78.3" data-decimals="1">0</span>%</dd>
+            <p class="stat__note">of the first 23 generations, end to end</p>
+          </div>
+          <div class="stat">
+            <dt class="mono muted">Median prompt → preview</dt>
+            <dd><span data-count="110">0</span>s</dd>
+            <p class="stat__note">p95 is 270 s</p>
+          </div>
+          <div class="stat">
+            <dt class="mono muted">PR reviewer · free tier</dt>
+            <dd><span data-count="5">0</span>/wk</dd>
+            <p class="stat__note">reviews, then Razorpay billing</p>
+          </div>
+        </dl>
+      </section>
+
+      <!-- WORK -->
+      <section class="work section" id="work" aria-labelledby="work-title">
+        <div class="work__head">
+          <p class="label mono"><span class="accent">03</span> / Selected work</p>
+          <h2 class="title" id="work-title" data-split-lines>Things I shipped</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card" aria-labelledby="p1">
+            <div class="card__info">
+              <p class="mono muted">01 — AI app builder</p>
+              <h3 class="card__title" id="p1">Suddh0</h3>
+              <p class="card__desc">
+                Describe an app in chat; an AI agent writes a working Next.js app inside an isolated E2B sandbox. Follow-up
+                prompts edit the same app instead of starting over.
+              </p>
+              <ul class="card__points">
+                <li>Inngest Agent Kit + NVIDIA Nemotron (NIM), with terminal, file-read and file-write tools in a router loop</li>
+                <li>Chat UI with file explorer, syntax highlighting and live preview</li>
+                <li>Admin dashboard tracking success rate and p50/p95 latency of every run</li>
+              </ul>
+              <ul class="chips mono">
+                <li>Next.js</li><li>TypeScript</li><li>Inngest</li><li>NVIDIA NIM</li><li>E2B</li><li>Clerk</li><li>Prisma</li>
+              </ul>
+              <p class="card__links">
+                <a class="pill pill--small" href="https://my-app-suddh.vercel.app/" target="_blank" rel="noreferrer" data-magnetic>Live demo ↗</a>
+                <a class="link" href="https://github.com/sudhansh-pandey03/my-app" target="_blank" rel="noreferrer">Source code</a>
+              </p>
+            </div>
+            <div class="card__visual card__visual--term" aria-hidden="true">
+              <div class="term">
+                <div class="term__bar"><i></i><i></i><i></i><span class="mono">agent run · illustration</span></div>
+                <div class="term__body mono" id="term">
+                  <p class="t-prompt">› build a habit tracker with streaks</p>
+                  <p>◇ sandbox ready</p>
+                  <p>◇ tool: terminal → npx create-next-app</p>
+                  <p>◇ tool: write → app/page.tsx</p>
+                  <p>◇ tool: write → components/streak.tsx</p>
+                  <p>◇ tool: terminal → npm run build</p>
+                  <p class="t-ok">✓ preview live</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" aria-labelledby="p2">
+            <div class="card__info">
+              <p class="mono muted">02 — GitHub App</p>
+              <h3 class="card__title" id="p2">AI PR Reviewer</h3>
+              <p class="card__desc">
+                Verifies GitHub webhook signatures, then an Inngest workflow chunks the diff, indexes it in Pinecone and posts
+                an AI review on the pull request, with context from the whole repo.
+              </p>
+              <ul class="card__points">
+                <li>RAG over the diff plus an on-demand full-repo sync in a separate Pinecone namespace</li>
+                <li>GitHub OAuth (Better Auth) and Razorpay billing with HMAC-verified webhooks</li>
+                <li>Append-only run log feeding p50/p95 webhook-to-review latency</li>
+              </ul>
+              <ul class="chips mono">
+                <li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Pinecone</li><li>Inngest</li><li>Vercel AI SDK</li>
+              </ul>
+              <p class="card__links">
+                <a class="pill pill--small" href="https://ai-code-review-02.vercel.app/" target="_blank" rel="noreferrer" data-magnetic>Live demo ↗</a>
+                <a class="link" href="https://github.com/sudhansh-pandey03/ai-code-review-02" target="_blank" rel="noreferrer">Source code</a>
+              </p>
+            </div>
+            <div class="card__visual">
+              <img src="/media/pr-reviewer.jpg" alt="AI PR Reviewer landing page" width="1440" height="900" loading="lazy" decoding="async" />
+            </div>
+          </article>
+
+          <article class="card card--empty" aria-label="Project 3 placeholder">
+            <p class="mono muted">03 — Next project</p>
+            <p class="card__title card__title--muted">[Project 3, add later]</p>
+          </article>
+        </div>
+
+        <div class="index">
+          <div class="index__head mono muted"><span>Project</span><span>Type</span><span>Open</span></div>
+          <ul class="index__list">
+            <li>
+              <a class="index__row" href="https://my-app-suddh.vercel.app/" target="_blank" rel="noreferrer" data-preview="0">
+                <span class="index__name">Suddh0</span><span class="index__type muted">AI app builder</span><span class="index__go" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a class="index__row" href="https://ai-code-review-02.vercel.app/" target="_blank" rel="noreferrer" data-preview="1">
+                <span class="index__name">AI PR Reviewer</span><span class="index__type muted">GitHub App</span><span class="index__go" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+          <div class="preview" aria-hidden="true">
+            <div class="preview__strip">
+              <div class="preview__slide preview__slide--suddh">
+                <span class="preview__logo">Suddh0</span>
+                <span class="mono">describe it, ship it</span>
+              </div>
+              <div class="preview__slide"><img src="/media/pr-reviewer.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async" /></div>
+            </div>
+            <span class="preview__view mono">View</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STACK -->
+      <section class="stack section" id="stack" aria-labelledby="stack-title">
+        <p class="label mono"><span class="accent">04</span> / Tech stack</p>
+        <h2 class="stack__title" id="stack-title" data-split-lines>My tech stack</h2>
+        <p class="stack__hint mono muted fine-only">Move your cursor through them</p>
+        <div class="stack__stage">
+          <canvas id="balls" aria-hidden="true"></canvas>
+          <span class="ball-tip mono" id="ball-tip" aria-hidden="true"></span>
+        </div>
+        <div class="stack__list">
+          <div><h3 class="mono accent">Languages &amp; frameworks</h3><p>TypeScript, JavaScript, SQL, HTML/CSS, React, Next.js, Node.js, Express.js, tRPC, Zod, TanStack Query, Tailwind CSS</p></div>
+          <div><h3 class="mono accent">Databases</h3><p>PostgreSQL, MongoDB, Prisma, Drizzle ORM, Pinecone</p></div>
+          <div><h3 class="mono accent">AI &amp; integrations</h3><p>RAG, AI agents (Inngest Agent Kit), NVIDIA NIM, OpenRouter, Vercel AI SDK, E2B, GitHub Apps, Razorpay</p></div>
+          <div><h3 class="mono accent">Backend &amp; tools</h3><p>REST, OpenAPI, webhooks, JWT, OAuth 2.0, Clerk, Better Auth, Inngest, Docker, Git, Turborepo, Postman</p></div>
+        </div>
+      </section>
+
+      <!-- PATH -->
+      <section class="path section" id="path" aria-labelledby="path-title">
+        <p class="label mono"><span class="accent">05</span> / Path</p>
+        <h2 class="title" id="path-title" data-split-lines>Where I've been</h2>
+        <ol class="rows">
+          <li class="row">
+            <span class="row__when mono muted">2022 – 2026</span>
+            <span class="row__what">B.Tech, Computer Science Engineering</span>
+            <span class="row__where muted">ITM GIDA, Gorakhpur (AKTU)</span>
+          </li>
+          <li class="row">
+            <span class="row__when mono muted">Cohort</span>
+            <span class="row__what">Web Development Cohort</span>
+            <span class="row__where muted">ChaiCode (Hitesh Choudhary)</span>
+          </li>
+          <li class="row">
+            <span class="row__when mono muted">—</span>
+            <span class="row__what placeholder">[Experience: role, company, dates. Add later]</span>
+            <span class="row__where muted"></span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact section" id="contact" aria-labelledby="contact-title">
+        <p class="label mono"><span class="accent">06</span> / Contact</p>
+        <div class="contact__top">
+          <h2 class="contact__title" id="contact-title" data-split-lines>Let's build something<br />that ships.</h2>
+          <a class="badge" href="mailto:sudhanshupandey198@gmail.com" data-magnetic aria-label="Get in touch by email">
+            <svg class="badge__ring" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+              <text><textPath href="#ring">GET IN TOUCH ✦ GET IN TOUCH ✦ GET IN TOUCH ✦ </textPath></text>
+            </svg>
+            <span class="badge__core" aria-hidden="true">✉</span>
+          </a>
+        </div>
+        <a class="contact__mail" href="mailto:sudhanshupandey198@gmail.com" data-magnetic>sudhanshupandey198@gmail.com <span aria-hidden="true">↗</span></a>
+        <ul class="socials mono">
+          <li><a class="link" href="https://github.com/sudhansh-pandey03" target="_blank" rel="noreferrer">GitHub</a></li>
+          <li><a class="link" href="https://www.linkedin.com/in/sudhanshu-pandey-2b06403a4/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><span class="placeholder">[X, add later]</span></li>
+          <li><span class="placeholder">[Resume PDF, add later]</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer mono muted">
+      <span>© 2026 Sudhanshu Pandey</span>
+      <span>Gorakhpur · <time id="clock">--:--</time> IST</span>
+      <a class="link" href="#top" data-scroll>Back to top ↑</a>
+    </footer>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
